@@ -16,7 +16,7 @@ This project builds on a previous work (currently in preparation for submission)
 
 ## Data
 
-INIA station records are the ground truth, ERA5-Land is the gridded product to correct, and CAMELS-CL is the alternative reference. All three are matched on date and site and combined into long-format cleaned files (one row per site per day). INIA is paired with the station-pixel ERA5-Land extraction (point-to-pixel), while CAMELS-CL is paired with the basin-mean ERA5-Land extraction (basin-to-basin). QDM is applied to ERA5-Land twice: once against INIA and once against CAMELS-CL, and the two corrected series are compared to assess congruence and divergence between references.
+INIA station records serve as the local observational reference, ERA5-Land is the gridded product to correct, and CAMELS-CL is the alternative reference. All three are matched on date and site and combined into long-format cleaned files (one row per site per day). INIA is paired with the station-pixel ERA5-Land extraction (point-to-pixel), while CAMELS-CL is paired with the basin-mean ERA5-Land extraction (basin-to-basin). QDM is applied to ERA5-Land twice: once against INIA and once against CAMELS-CL, and the two corrected series are compared to assess congruence and divergence between references.
 
 | File | Description | Source |
 |------|-------------|--------|
