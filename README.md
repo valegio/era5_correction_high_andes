@@ -38,42 +38,42 @@ INIA station records are the ground truth, ERA5-Land is the gridded product to c
 era5_correction_high_andes/
 ├── README.md                    ← you are here
 ├── raw_data/                    ← original data, never edited
-    ├── era5_daily_putre_caspana_basins.csv
-    ├── era5_daily_putre_caspana_stations.csv
-    ├── inia_caspana_20261215.csv
-    ├── inia_putre_20261215.csv
-    ├── tmean_cr2met_C_day.csv
+|    ├── era5_daily_putre_caspana_basins.csv
+|    ├── era5_daily_putre_caspana_stations.csv
+|    ├── inia_caspana_20261215.csv
+|    ├── inia_putre_20261215.csv
+|    ├── tmean_cr2met_C_day.csv
 │   └── precip_cr2met_mm_day.csv
 ├── clean_data/                  ← output of 1_data_clean.ipynb
-    ├── 1_camels_daily_putre_caspana_basins_clean.csv
-    ├── 1_era5_daily_putre_caspana_basins_clean.csv
-    ├── 1_era5_daily_putre_caspana_stations_clean.csv
+|    ├── 1_camels_daily_putre_caspana_basins_clean.csv
+|    ├── 1_era5_daily_putre_caspana_basins_clean.csv
+|    ├── 1_era5_daily_putre_caspana_stations_clean.csv
 │   └── 1_inia_daily_putre_caspana_stations_clean.csv
 ├── figures/                     ← plots and tables
-    ├── 2_precipitation_putre_era5_inia_scatter.png
-    ├── 2_precipitation_putre_era5_inia_histogram.png
-    ├── 2_precipitation_putre_era5_inia_qqplot.png
-    ├── 2_precipitation_putre_era5_camels_scatter.png
-    ├── 2_precipitation_putre_era5_camels_histogram.png
-    ├── 2_precipitation_putre_era5_camels_qqplot.png
-    ├── 2_precipitation_caspana_era5_inia_scatter.png
-    ├── 2_precipitation_caspana_era5_inia_histogram.png
-    ├── 2_precipitation_caspana_era5_inia_qqplot.png
-    ├── 2_precipitation_caspana_era5_camels_scatter.png
-    ├── 2_precipitation_caspana_era5_camels_histogram.png
-    ├── 2_precipitation_caspana_era5_camels_qqplot.png
-    ├── 2_temperature_putre_era5_inia_scatter.png
-    ├── 2_temperature_putre_era5_inia_histogram.png
-    ├── 2_temperature_putre_era5_inia_qqplot.png
-    ├── 2_temperature_putre_era5_camels_scatter.png
-    ├──2_temperature_putre_era5_camels_histogram.png
-    ├──2_temperature_putre_era5_camels_qqplot.png
-    ├──2_temperature_caspana_era5_inia_scatter.png
-    ├──2_temperature_caspana_era5_inia_histogram.png
-    ├──2_temperature_caspana_era5_inia_qqplot.png
-    ├──2_temperature_caspana_era5_camels_scatter.png
-    ├──2_temperature_caspana_era5_camels_histogram.png
-    ├──2_temperature_caspana_era5_camels_qqplot.png
+|    ├── 2_precipitation_putre_era5_inia_scatter.png
+|    ├── 2_precipitation_putre_era5_inia_histogram.png
+|    ├── 2_precipitation_putre_era5_inia_qqplot.png
+|    ├── 2_precipitation_putre_era5_camels_scatter.png
+|    ├── 2_precipitation_putre_era5_camels_histogram.png
+|    ├── 2_precipitation_putre_era5_camels_qqplot.png
+|    ├── 2_precipitation_caspana_era5_inia_scatter.png
+|    ├── 2_precipitation_caspana_era5_inia_histogram.png
+|    ├── 2_precipitation_caspana_era5_inia_qqplot.png
+|    ├── 2_precipitation_caspana_era5_camels_scatter.png
+|    ├── 2_precipitation_caspana_era5_camels_histogram.png
+|    ├── 2_precipitation_caspana_era5_camels_qqplot.png
+|    ├── 2_temperature_putre_era5_inia_scatter.png
+|    ├── 2_temperature_putre_era5_inia_histogram.png
+|    ├── 2_temperature_putre_era5_inia_qqplot.png
+|    ├── 2_temperature_putre_era5_camels_scatter.png
+|    ├──2_temperature_putre_era5_camels_histogram.png
+|    ├──2_temperature_putre_era5_camels_qqplot.png
+|    ├──2_temperature_caspana_era5_inia_scatter.png
+|    ├──2_temperature_caspana_era5_inia_histogram.png
+|    ├──2_temperature_caspana_era5_inia_qqplot.png
+|    ├──2_temperature_caspana_era5_camels_scatter.png
+|    ├──2_temperature_caspana_era5_camels_histogram.png
+|    ├──2_temperature_caspana_era5_camels_qqplot.png
 └── scripts/                     ← notebooks, numbered in the order they run
     ├── 0_project_setup.ipynb
     ├── 1_data_clean.ipynb
