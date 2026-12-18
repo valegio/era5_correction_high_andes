@@ -52,7 +52,8 @@ era5_correction_high_andes/
 ├── figures/                     ← plots and tables (coming in later scripts)
 └── scripts/                     ← notebooks, numbered in the order they run
     ├── 0_project_setup.ipynb
-    └── 1_data_clean.ipynb
+    ├── 1_data_clean.ipynb
+    └── 2_EDA.ipynb
 ```
 
 ## How to run the code
@@ -79,7 +80,6 @@ Each notebook mounts Google Drive with one Python cell (`drive.mount()`), then s
    
 **Known data issues:**
 - Temporal coverage differs: ERA5-Land 1950–2026, CAMELS-CL 1979–2020, INIA 2014–2026. The common calibration window is limited to ~2014 to 2020. 
-- ERA5-Land precipitation has small negative values, likely numerical artefacts.
 
 ## Status and next steps
 
@@ -91,4 +91,4 @@ Each notebook mounts Google Drive with one Python cell (`drive.mount()`), then s
 - [ ] Apply both transfer functions to pixel sampled ERA5 and assess congruence
 
 ## AI Disclosure 
-I used DeepSeek as a writing aid throughout this project. The AI helped me structure and translate ideas from Spanish, and summarize what the script does, to create this README. The research question, the selection of datasets and correction method, the decision to use Putre and Caspana as study basins, and all code in `1_data_clean.ipynb` are my own. The `0_project_setup` script is based on a template provided in the course.
+I used DeepSeek as a writing aid throughout this project. The AI helped me structure and translate ideas from Spanish, and summarize what the script does, to create this README. The research question, the selection of datasets and correction method, the decision to use Putre and Caspana as study basins, and all code in `1_data_clean.ipynb` and `2_EDA.ipynb` are my own. The `0_project_setup` script is based on a template provided in the course.
