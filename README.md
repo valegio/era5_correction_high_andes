@@ -16,6 +16,8 @@ This project builds on a previous work (currently in preparation for submission)
 
 ## Data
 
+INIA station records are the ground truth, ERA5-Land is the gridded product to correct, and CAMELS-CL is the alternative reference. All three are matched on date and site and combined into long-format cleaned files (one row per site per day). INIA is paired with the station-pixel ERA5-Land extraction (point-to-pixel), while CAMELS-CL is paired with the basin-mean ERA5-Land extraction (basin-to-basin). QDM is applied to ERA5-Land twice: once against INIA and once against CAMELS-CL, and the two corrected series are compared to assess congruence and divergence between references.
+
 | File | Description | Source |
 |------|-------------|--------|
 | `raw_data/era5_daily_putre_caspana_basins.csv` | Daily basin-mean ERA5-Land time series for the Putre and Caspana basins. Contains ~50 variables, including total precipitation (m) and 2-m temperature (K). | Copernicus, ERA5-Land — downloaded [2026/11/15] via [Google Earth Engine](https://code.earthengine.google.com/7d67c1e504f3e2f7c31466281530c7fc) | 
@@ -29,7 +31,6 @@ This project builds on a previous work (currently in preparation for submission)
 | `clean_data/1_era5_daily_putre_caspana_stations_clean.csv` | Cleaned daily ERA5-Land time series sampled at the pixel containing each station. Contains only precipitation (mm/day) and temperature (°C). One row per station per day | Made by `scripts/1_data_clean.ipynb` |
 | `clean_data/1_inia_daily_putre_caspana_stations_clean.csv` | Cleaned daily INIA station observations for Putre and Caspana, combined into a single file. Contains only precipitation (mm/day) and temperature (°C). One row per station per day, with station metadata attached. | Made by `scripts/1_data_clean.ipynb` |
 
-INIA station records are the ground truth, ERA5-Land is the gridded product to correct, and CAMELS-CL is the alternative reference. All three are matched on date and site and combined into long-format cleaned files (one row per site per day). INIA is paired with the station-pixel ERA5-Land extraction (point-to-pixel), while CAMELS-CL is paired with the basin-mean ERA5-Land extraction (basin-to-basin). QDM is applied to ERA5-Land twice: once against INIA and once against CAMELS-CL, and the two corrected series are compared to assess congruence and divergence between references.
 
 ## Repository structure
 
